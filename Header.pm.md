@@ -29,7 +29,7 @@ attributes do exist in the VCF header and meta-info lines).
 For example, while when validation is `'basic'` the ##contig meta-info lines
 may not exist. The relaxed validation may prove useful in cases of heavily 
 customized applications which rely on the basics of the VCF format though.
-- **'strict'**: When validation is `'strict'`, VCF::Header performs as many 
+- **strict**: When validation is `'strict'`, VCF::Header performs as many 
 validation steps as possible in order to comply with each VCF format version 
 specs.
 
