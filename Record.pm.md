@@ -166,13 +166,13 @@ must be an array reference (see example below).
 
 Currently **ALL** the fields of $search must be specified.
 
-my $search = {
-    'chrom' => "1",
-    'pos' => 123456,
-    'ref' => "A",
-    'alt' => \["G"\]
-}
-$record->lookup($search);
+    my $search = {
+        'chrom' => "1",
+        'pos' => 123456,
+        'ref' => "A",
+        'alt' => \["G"\]
+    }
+    $record->lookup($search);
 
 TODO: A more sophisticated find method looking with additional criteria, like
       a filter value, a range of coordinates etc. The input VCF will have to be
