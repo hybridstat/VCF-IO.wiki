@@ -37,7 +37,7 @@ deviations from the specs are allowed (e.g. chromosome may not exist in the
 ##contig meta-info lines may not exist at all in the case of the header). The
 relaxed validation may prove useful in cases of heavily customized applications
 which rely on the basics of the VCF format though.
-- **'strict'**: When validation is `'strict'`, VCF::IO performs as many validation
+- **strict**: When validation is `'strict'`, VCF::IO performs as many validation
 steps as possible in order to comply with each VCF format version specs.
 
 If validation parameter is not provided, the strict validation is performed by
